@@ -1,0 +1,948 @@
+1
+00:00:07,980 --> 00:00:10,500
+The Masque of the Red Death
+
+2
+00:00:10,500 --> 00:00:13,360
+by Edgar Allan Poe
+
+3
+00:00:13,530 --> 00:00:16,800
+The “Red Death” had long devastated the country.
+
+4
+00:00:17,740 --> 00:00:22,300
+No pestilence had ever been so fatal, or so hideous.
+
+5
+00:00:22,300 --> 00:00:29,220
+Blood was its Avatar and its seal—the redness and the horror of blood.
+
+6
+00:00:30,180 --> 00:00:33,321
+There were sharp pains, and sudden dizziness,
+
+7
+00:00:33,321 --> 00:00:37,300
+and then profuse bleeding at the pores, with dissolution.
+
+8
+00:00:38,380 --> 00:00:43,133
+The scarlet stains upon the body and especially upon the face of the victim,
+
+9
+00:00:43,133 --> 00:00:48,012
+were the pest ban which shut him out from the aid and from the sympathy of his
+
+10
+00:00:48,012 --> 00:00:48,700
+fellow-men.
+
+11
+00:00:48,700 --> 00:00:53,534
+And the whole seizure, progress and termination of the disease,
+
+12
+00:00:53,534 --> 00:00:56,220
+were the incidents of half an hour.
+
+13
+00:00:56,940 --> 00:01:01,560
+But the Prince Prospero was happy and dauntless and sagacious.
+
+14
+00:01:02,420 --> 00:01:05,216
+When his dominions were half depopulated,
+
+15
+00:01:05,216 --> 00:01:10,946
+he summoned to his presence a thousand hale and light-hearted friends from among the
+
+16
+00:01:10,946 --> 00:01:16,607
+knights and dames of his court, and with these retired to the deep seclusion of one
+
+17
+00:01:16,607 --> 00:01:18,380
+of his castellated abbeys.
+
+18
+00:01:19,120 --> 00:01:22,560
+This was an extensive and magnificent structure,
+
+19
+00:01:22,560 --> 00:01:26,860
+the creation of the prince’s own eccentric yet august taste.
+
+20
+00:01:27,880 --> 00:01:30,840
+A strong and lofty wall girdled it in.
+
+21
+00:01:31,740 --> 00:01:33,760
+This wall had gates of iron.
+
+22
+00:01:34,800 --> 00:01:40,233
+The courtiers, having entered, brought furnaces and massy hammers and welded the
+
+23
+00:01:40,233 --> 00:01:40,833
+bolts.
+
+24
+00:01:41,600 --> 00:01:47,344
+They resolved to leave means neither of ingress nor egress to the sudden impulses of
+
+25
+00:01:47,344 --> 00:01:49,600
+despair or of frenzy from within.
+
+26
+00:01:50,660 --> 00:01:52,920
+The abbey was amply provisioned.
+
+27
+00:01:53,560 --> 00:01:57,720
+With such precautions the courtiers might bid defiance to contagion.
+
+28
+00:01:58,520 --> 00:02:01,080
+The external world could take care of itself.
+
+29
+00:02:02,100 --> 00:02:05,940
+In the meantime it was folly to grieve, or to think.
+
+30
+00:02:06,660 --> 00:02:09,780
+The prince had provided all the appliances of pleasure.
+
+31
+00:02:10,680 --> 00:02:15,710
+There were buffoons, there were improvisatori, there were ballet-dancers,
+
+32
+00:02:15,710 --> 00:02:19,500
+there were musicians, there was Beauty, there was wine.
+
+33
+00:02:20,540 --> 00:02:23,200
+All these and security were within.
+
+34
+00:02:24,200 --> 00:02:26,400
+Without was the “Red Death”.
+
+35
+00:02:27,520 --> 00:02:32,250
+It was towards the close of the fifth or sixth month of his seclusion,
+
+36
+00:02:32,250 --> 00:02:35,831
+and while the pestilence raged most furiously abroad,
+
+37
+00:02:35,831 --> 00:02:41,303
+that the Prince Prospero entertained his thousand friends at a masked ball of the
+
+38
+00:02:41,303 --> 00:02:43,060
+most unusual magnificence.
+
+39
+00:02:43,060 --> 00:02:46,820
+It was a voluptuous scene, that masquerade.
+
+40
+00:02:47,620 --> 00:02:51,140
+But first let me tell of the rooms in which it was held.
+
+41
+00:02:52,080 --> 00:02:55,380
+These were seven—an imperial suite.
+
+42
+00:02:56,480 --> 00:03:01,218
+In many palaces, however, such suites form a long and straight vista,
+
+43
+00:03:01,218 --> 00:03:06,026
+while the folding doors slide back nearly to the walls on either hand,
+
+44
+00:03:06,026 --> 00:03:09,940
+so that the view of the whole extent is scarcely impeded.
+
+45
+00:03:09,940 --> 00:03:15,925
+Here the case was very different, as might have been expected from the duke’s love
+
+46
+00:03:15,925 --> 00:03:17,020
+of the bizarre.
+
+47
+00:03:17,700 --> 00:03:23,083
+The apartments were so irregularly disposed that the vision embraced but little more
+
+48
+00:03:23,083 --> 00:03:24,300
+than one at a time.
+
+49
+00:03:24,960 --> 00:03:28,943
+There was a sharp turn at every twenty or thirty yards,
+
+50
+00:03:28,943 --> 00:03:31,260
+and at each turn a novel effect.
+
+51
+00:03:32,120 --> 00:03:35,423
+To the right and left, in the middle of each wall,
+
+52
+00:03:35,423 --> 00:03:40,907
+a tall and narrow Gothic window looked out upon a closed corridor which pursued the
+
+53
+00:03:40,907 --> 00:03:42,360
+windings of the suite.
+
+54
+00:03:43,360 --> 00:03:47,808
+These windows were of stained glass whose colour varied in accordance with the
+
+55
+00:03:47,808 --> 00:03:51,800
+prevailing hue of the decorations of the chamber into which it opened.
+
+56
+00:03:52,860 --> 00:03:55,535
+That at the eastern extremity was hung,
+
+57
+00:03:55,535 --> 00:03:59,240
+for example in blue—and vividly blue were its windows.
+
+58
+00:04:00,080 --> 00:04:04,080
+The second chamber was purple in its ornaments and tapestries,
+
+59
+00:04:04,080 --> 00:04:06,080
+and here the panes were purple.
+
+60
+00:04:06,940 --> 00:04:10,560
+The third was green throughout, and so were the casements.
+
+61
+00:04:11,400 --> 00:04:17,751
+The fourth was furnished and lighted with orange—the fifth with white—the sixth with
+
+62
+00:04:17,751 --> 00:04:18,351
+violet.
+
+63
+00:04:19,280 --> 00:04:24,789
+The seventh apartment was closely shrouded in black velvet tapestries that hung all
+
+64
+00:04:24,789 --> 00:04:27,179
+over the ceiling and down the walls,
+
+65
+00:04:27,179 --> 00:04:31,560
+falling in heavy folds upon a carpet of the same material and hue.
+
+66
+00:04:31,560 --> 00:04:36,838
+But in this chamber only, the colour of the windows failed to correspond with the
+
+67
+00:04:36,838 --> 00:04:37,620
+decorations.
+
+68
+00:04:38,440 --> 00:04:43,520
+The panes here were scarlet—a deep blood colour.
+
+69
+00:04:43,520 --> 00:04:48,048
+Now in no one of the seven apartments was there any lamp or candelabrum,
+
+70
+00:04:48,048 --> 00:04:53,080
+amid the profusion of golden ornaments that lay scattered to and fro or depended
+
+71
+00:04:53,080 --> 00:04:53,960
+from the roof.
+
+72
+00:04:53,960 --> 00:04:59,749
+There was no light of any kind emanating from lamp or candle within the suite of
+
+73
+00:04:59,749 --> 00:05:00,400
+chambers.
+
+74
+00:05:01,550 --> 00:05:07,646
+But in the corridors that followed the suite, there stood, opposite to each window,
+
+75
+00:05:07,646 --> 00:05:10,731
+a heavy tripod, bearing a brazier of fire,
+
+76
+00:05:10,731 --> 00:05:16,533
+that projected its rays through the tinted glass and so glaringly illumined the
+
+77
+00:05:16,533 --> 00:05:17,133
+room.
+
+78
+00:05:17,580 --> 00:05:22,220
+And thus were produced a multitude of gaudy and fantastic appearances.
+
+79
+00:05:22,220 --> 00:05:27,792
+But in the western or black chamber the effect of the fire-light that streamed upon
+
+80
+00:05:27,792 --> 00:05:32,961
+the dark hangings through the blood-tinted panes, was ghastly in the extreme,
+
+81
+00:05:32,961 --> 00:05:37,727
+and produced so wild a look upon the countenances of those who entered,
+
+82
+00:05:37,727 --> 00:05:43,231
+that there were few of the company bold enough to set foot within its precincts at
+
+83
+00:05:43,231 --> 00:05:43,831
+all.
+
+84
+00:05:44,500 --> 00:05:50,302
+It was in this apartment, also, that there stood against the western wall,
+
+85
+00:05:50,302 --> 00:05:52,340
+a gigantic clock of ebony.
+
+86
+00:05:53,060 --> 00:05:58,087
+Its pendulum swung to and fro with a dull, heavy, monotonous clang;
+
+87
+00:05:58,087 --> 00:06:02,138
+and when the minute-hand made the circuit of the face,
+
+88
+00:06:02,138 --> 00:06:08,140
+and the hour was to be stricken, there came from the brazen lungs of the clock a
+
+89
+00:06:08,140 --> 00:06:12,942
+sound which was clear and loud and deep and exceedingly musical,
+
+90
+00:06:12,942 --> 00:06:18,194
+but of so peculiar a note and emphasis that, at each lapse of an hour,
+
+91
+00:06:18,194 --> 00:06:23,446
+the musicians of the orchestra were constrained to pause, momentarily,
+
+92
+00:06:23,446 --> 00:06:26,822
+in their performance, to harken to the sound;
+
+93
+00:06:26,822 --> 00:06:30,948
+and thus the waltzers perforce ceased their evolutions;
+
+94
+00:06:30,948 --> 00:06:35,675
+and there was a brief disconcert of the whole gay company; and,
+
+95
+00:06:35,675 --> 00:06:41,977
+while the chimes of the clock yet rang, it was observed that the giddiest grew pale,
+
+96
+00:06:41,977 --> 00:06:48,129
+and the more aged and sedate passed their hands over their brows as if in confused
+
+97
+00:06:48,129 --> 00:06:49,780
+reverie or meditation.
+
+98
+00:06:50,560 --> 00:06:53,059
+But when the echoes had fully ceased,
+
+99
+00:06:53,059 --> 00:06:56,232
+a light laughter at once pervaded the assembly;
+
+100
+00:06:56,232 --> 00:07:01,635
+the musicians looked at each other and smiled as if at their own nervousness and
+
+101
+00:07:01,635 --> 00:07:05,079
+folly, and made whispering vows, each to the other,
+
+102
+00:07:05,079 --> 00:07:10,278
+that the next chiming of the clock should produce in them no similar emotion;
+
+103
+00:07:10,278 --> 00:07:13,182
+and then, after the lapse of sixty minutes,
+
+104
+00:07:13,182 --> 00:07:18,854
+(which embrace three thousand and six hundred seconds of the Time that flies,) there
+
+105
+00:07:18,854 --> 00:07:21,420
+came yet another chiming of the clock,
+
+106
+00:07:21,420 --> 00:07:26,620
+and then were the same disconcert and tremulousness and meditation as before.
+
+107
+00:07:27,380 --> 00:07:31,980
+But, in spite of these things, it was a gay and magnificent revel.
+
+108
+00:07:32,700 --> 00:07:34,680
+The tastes of the duke were peculiar.
+
+109
+00:07:35,500 --> 00:07:38,060
+He had a fine eye for colours and effects.
+
+110
+00:07:38,840 --> 00:07:41,320
+He disregarded the decora of mere fashion.
+
+111
+00:07:42,060 --> 00:07:47,880
+His plans were bold and fiery, and his conceptions glowed with barbaric lustre.
+
+112
+00:07:48,600 --> 00:07:50,520
+There are some who would have thought him mad.
+
+113
+00:07:51,280 --> 00:07:53,100
+His followers felt that he was not.
+
+114
+00:07:53,800 --> 00:07:58,880
+It was necessary to hear and see and touch him to be sure that he was not.
+
+115
+00:07:59,640 --> 00:08:05,213
+He had directed, in great part, the movable embellishments of the seven chambers,
+
+116
+00:08:05,213 --> 00:08:10,856
+upon occasion of this great fête; and it was his own guiding taste which had given
+
+117
+00:08:10,856 --> 00:08:12,920
+character to the masqueraders.
+
+118
+00:08:13,700 --> 00:08:15,660
+Be sure they were grotesque.
+
+119
+00:08:16,320 --> 00:08:22,275
+There were much glare and glitter and piquancy and phantasm—much of what has been
+
+120
+00:08:22,275 --> 00:08:24,040
+since seen in “Hernani”.
+
+121
+00:08:24,840 --> 00:08:28,440
+There were arabesque figures with unsuited limbs and appointments.
+
+122
+00:08:28,440 --> 00:08:33,080
+There were delirious fancies such as the madman fashions.
+
+123
+00:08:33,600 --> 00:08:39,145
+There were much of the beautiful, much of the wanton, much of the bizarre,
+
+124
+00:08:39,145 --> 00:08:44,841
+something of the terrible, and not a little of that which might have excited
+
+125
+00:08:44,841 --> 00:08:45,441
+disgust.
+
+126
+00:08:46,040 --> 00:08:52,020
+To and fro in the seven chambers there stalked, in fact, a multitude of dreams.
+
+127
+00:08:52,020 --> 00:08:57,728
+And these—the dreams—writhed in and about taking hue from the rooms,
+
+128
+00:08:57,728 --> 00:09:04,360
+and causing the wild music of the orchestra to seem as the echo of their steps.
+
+129
+00:09:05,200 --> 00:09:10,660
+And, anon, there strikes the ebony clock which stands in the hall of the velvet.
+
+130
+00:09:11,360 --> 00:09:18,620
+And then, for a moment, all is still, and all is silent save the voice of the clock.
+
+131
+00:09:18,620 --> 00:09:22,220
+The dreams are stiff-frozen as they stand.
+
+132
+00:09:22,920 --> 00:09:29,013
+But the echoes of the chime die away—they have endured but an instant—and a light,
+
+133
+00:09:29,013 --> 00:09:33,100
+half-subdued laughter floats after them as they depart.
+
+134
+00:09:33,720 --> 00:09:37,755
+And now again the music swells, and the dreams live,
+
+135
+00:09:37,755 --> 00:09:41,247
+and writhe to and fro more merrily than ever,
+
+136
+00:09:41,247 --> 00:09:47,299
+taking hue from the many tinted windows through which stream the rays from the
+
+137
+00:09:47,299 --> 00:09:47,920
+tripods.
+
+138
+00:09:47,920 --> 00:09:52,015
+But to the chamber which lies most westwardly of the seven,
+
+139
+00:09:52,015 --> 00:09:57,290
+there are now none of the maskers who venture; for the night is waning away;
+
+140
+00:09:57,290 --> 00:10:01,801
+and there flows a ruddier light through the blood-coloured panes;
+
+141
+00:10:01,801 --> 00:10:04,994
+and the blackness of the sable drapery appals;
+
+142
+00:10:04,994 --> 00:10:08,464
+and to him whose foot falls upon the sable carpet,
+
+143
+00:10:08,464 --> 00:10:14,225
+there comes from the near clock of ebony a muffled peal more solemnly emphatic than
+
+144
+00:10:14,225 --> 00:10:19,917
+any which reaches their ears who indulged in the more remote gaieties of the other
+
+145
+00:10:19,917 --> 00:10:20,680
+apartments.
+
+146
+00:10:22,420 --> 00:10:26,158
+But these other apartments were densely crowded,
+
+147
+00:10:26,158 --> 00:10:29,740
+and in them beat feverishly the heart of life.
+
+148
+00:10:30,400 --> 00:10:35,769
+And the revel went whirlingly on, until at length there commenced the sounding of
+
+149
+00:10:35,769 --> 00:10:37,360
+midnight upon the clock.
+
+150
+00:10:38,040 --> 00:10:41,309
+And then the music ceased, as I have told;
+
+151
+00:10:41,309 --> 00:10:45,045
+and the evolutions of the waltzers were quieted;
+
+152
+00:10:45,045 --> 00:10:49,560
+and there was an uneasy cessation of all things as before.
+
+153
+00:10:50,280 --> 00:10:55,199
+But now there were twelve strokes to be sounded by the bell of the clock;
+
+154
+00:10:55,199 --> 00:11:00,387
+and thus it happened, perhaps, that more of thought crept, with more of time,
+
+155
+00:11:00,387 --> 00:11:04,700
+into the meditations of the thoughtful among those who revelled.
+
+156
+00:11:04,700 --> 00:11:07,024
+And thus too, it happened, perhaps,
+
+157
+00:11:07,024 --> 00:11:12,072
+that before the last echoes of the last chime had utterly sunk into silence,
+
+158
+00:11:12,072 --> 00:11:17,451
+there were many individuals in the crowd who had found leisure to become aware of
+
+159
+00:11:17,451 --> 00:11:22,565
+the presence of a masked figure which had arrested the attention of no single
+
+160
+00:11:22,565 --> 00:11:23,760
+individual before.
+
+161
+00:11:24,520 --> 00:11:30,706
+And the rumour of this new presence having spread itself whisperingly around,
+
+162
+00:11:30,706 --> 00:11:35,768
+there arose at length from the whole company a buzz, or murmur,
+
+163
+00:11:35,768 --> 00:11:42,035
+expressive of disapprobation and surprise—then, finally, of terror, of horror,
+
+164
+00:11:42,035 --> 00:11:43,240
+and of disgust.
+
+165
+00:11:43,820 --> 00:11:47,548
+In an assembly of phantasms such as I have painted,
+
+166
+00:11:47,548 --> 00:11:53,029
+it may well be supposed that no ordinary appearance could have excited such
+
+167
+00:11:53,029 --> 00:11:53,760
+sensation.
+
+168
+00:11:54,420 --> 00:11:59,461
+In truth the masquerade licence of the night was nearly unlimited;
+
+169
+00:11:59,461 --> 00:12:03,203
+but the figure in question had out-Heroded Herod,
+
+170
+00:12:03,203 --> 00:12:08,320
+and gone beyond the bounds of even the prince’s indefinite decorum.
+
+171
+00:12:08,620 --> 00:12:13,545
+There are chords in the hearts of the most reckless which cannot be touched without
+
+172
+00:12:13,545 --> 00:12:14,145
+emotion.
+
+173
+00:12:14,620 --> 00:12:19,688
+Even with the utterly lost, to whom life and death are equally jests,
+
+174
+00:12:19,688 --> 00:12:23,140
+there are matters of which no jest can be made.
+
+175
+00:12:23,780 --> 00:12:29,823
+The whole company, indeed, seemed now deeply to feel that in the costume and bearing
+
+176
+00:12:29,823 --> 00:12:33,420
+of the stranger neither wit nor propriety existed.
+
+177
+00:12:34,420 --> 00:12:40,132
+The figure was tall and gaunt, and shrouded from head to foot in the habiliments of
+
+178
+00:12:40,132 --> 00:12:40,820
+the grave.
+
+179
+00:12:41,680 --> 00:12:46,813
+The mask which concealed the visage was made so nearly to resemble the countenance
+
+180
+00:12:46,813 --> 00:12:51,508
+of a stiffened corpse that the closest scrutiny must have had difficulty in
+
+181
+00:12:51,508 --> 00:12:52,760
+detecting the cheat.
+
+182
+00:12:53,460 --> 00:12:57,250
+And yet all this might have been endured, if not approved,
+
+183
+00:12:57,250 --> 00:12:59,080
+by the mad revellers around.
+
+184
+00:12:59,800 --> 00:13:04,900
+But the mummer had gone so far as to assume the type of the Red Death.
+
+185
+00:13:05,660 --> 00:13:09,239
+His vesture was dabbled in blood—and his broad brow,
+
+186
+00:13:09,239 --> 00:13:14,400
+with all the features of the face, was besprinkled with the scarlet horror.
+
+187
+00:13:14,840 --> 00:13:20,250
+When the eyes of the Prince Prospero fell upon this spectral image (which,
+
+188
+00:13:20,250 --> 00:13:25,368
+with a slow and solemn movement, as if more fully to sustain its role,
+
+189
+00:13:25,368 --> 00:13:30,266
+stalked to and fro among the waltzers) he was seen to be convulsed,
+
+190
+00:13:30,266 --> 00:13:35,822
+in the first moment with a strong shudder either of terror or distaste; but,
+
+191
+00:13:35,822 --> 00:13:38,820
+in the next, his brow reddened with rage.
+
+192
+00:13:39,520 --> 00:13:45,107
+“Who dares,”—he demanded hoarsely of the courtiers who stood near him—“who dares
+
+193
+00:13:45,107 --> 00:13:47,900
+insult us with this blasphemous mockery?
+
+194
+00:13:48,500 --> 00:13:53,541
+Seize him and unmask him—that we may know whom we have to hang, at sunrise,
+
+195
+00:13:53,541 --> 00:13:55,020
+from the battlements!”
+
+196
+00:13:55,560 --> 00:14:01,084
+It was in the eastern or blue chamber in which stood the Prince Prospero as he
+
+197
+00:14:01,084 --> 00:14:02,500
+uttered these words.
+
+198
+00:14:03,420 --> 00:14:07,654
+They rang throughout the seven rooms loudly and clearly,
+
+199
+00:14:07,654 --> 00:14:10,754
+for the prince was a bold and robust man,
+
+200
+00:14:10,754 --> 00:14:15,140
+and the music had become hushed at the waving of his hand.
+
+201
+00:14:15,480 --> 00:14:18,686
+It was in the blue room where stood the prince,
+
+202
+00:14:18,686 --> 00:14:21,620
+with a group of pale courtiers by his side.
+
+203
+00:14:22,420 --> 00:14:27,996
+At first, as he spoke, there was a slight rushing movement of this group in the
+
+204
+00:14:27,996 --> 00:14:33,360
+direction of the intruder, who at the moment was also near at hand, and now,
+
+205
+00:14:33,360 --> 00:14:38,300
+with deliberate and stately step, made closer approach to the speaker.
+
+206
+00:14:39,020 --> 00:14:44,557
+But from a certain nameless awe with which the mad assumptions of the mummer had
+
+207
+00:14:44,557 --> 00:14:50,095
+inspired the whole party, there were found none who put forth hand to seize him;
+
+208
+00:14:50,095 --> 00:14:55,078
+so that, unimpeded, he passed within a yard of the prince’s person; and,
+
+209
+00:14:55,078 --> 00:14:58,401
+while the vast assembly, as if with one impulse,
+
+210
+00:14:58,401 --> 00:15:04,146
+shrank from the centres of the rooms to the walls, he made his way uninterruptedly,
+
+211
+00:15:04,146 --> 00:15:09,614
+but with the same solemn and measured step which had distinguished him from the
+
+212
+00:15:09,614 --> 00:15:14,528
+first, through the blue chamber to the purple—through the purple to the
+
+213
+00:15:14,528 --> 00:15:19,927
+green—through the green to the orange—through this again to the white—and even
+
+214
+00:15:19,927 --> 00:15:24,980
+thence to the violet, ere a decided movement had been made to arrest him.
+
+215
+00:15:25,800 --> 00:15:28,939
+It was then, however, that the Prince Prospero,
+
+216
+00:15:28,939 --> 00:15:33,279
+maddening with rage and the shame of his own momentary cowardice,
+
+217
+00:15:33,279 --> 00:15:36,084
+rushed hurriedly through the six chambers,
+
+218
+00:15:36,084 --> 00:15:41,360
+while none followed him on account of a deadly terror that had seized upon all.
+
+219
+00:15:42,140 --> 00:15:46,905
+He bore aloft a drawn dagger, and had approached, in rapid impetuosity,
+
+220
+00:15:46,905 --> 00:15:51,670
+to within three or four feet of the retreating figure, when the latter,
+
+221
+00:15:51,670 --> 00:15:55,294
+having attained the extremity of the velvet apartment,
+
+222
+00:15:55,294 --> 00:15:58,180
+turned suddenly and confronted his pursuer.
+
+223
+00:15:58,920 --> 00:16:04,358
+There was a sharp cry—and the dagger dropped gleaming upon the sable carpet,
+
+224
+00:16:04,358 --> 00:16:09,940
+upon which, instantly afterwards, fell prostrate in death the Prince Prospero.
+
+225
+00:16:10,960 --> 00:16:14,213
+Then, summoning the wild courage of despair,
+
+226
+00:16:14,213 --> 00:16:20,202
+a throng of the revellers at once threw themselves into the black apartment, and,
+
+227
+00:16:20,202 --> 00:16:26,265
+seizing the mummer, whose tall figure stood erect and motionless within the shadow
+
+228
+00:16:26,265 --> 00:16:32,402
+of the ebony clock, gasped in unutterable horror at finding the grave cerements and
+
+229
+00:16:32,402 --> 00:16:37,134
+corpse-like mask, which they handled with so violent a rudeness,
+
+230
+00:16:37,134 --> 00:16:39,500
+untenanted by any tangible form.
+
+231
+00:16:40,260 --> 00:16:44,860
+And now was acknowledged the presence of the Red Death.
+
+232
+00:16:45,760 --> 00:16:48,660
+He had come like a thief in the night.
+
+233
+00:16:49,300 --> 00:16:55,125
+And one by one dropped the revellers in the blood-bedewed halls of their revel,
+
+234
+00:16:55,125 --> 00:16:58,960
+and died each in the despairing posture of his fall.
+
+235
+00:16:58,960 --> 00:17:04,940
+And the life of the ebony clock went out with that of the last of the gay.
+
+236
+00:17:05,440 --> 00:17:08,340
+And the flames of the tripods expired.
+
+237
+00:17:09,340 --> 00:17:16,200
+And Darkness and Decay and the Red Death held illimitable dominion over all.
+
